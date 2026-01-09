@@ -3,3 +3,11 @@ package-lock.json
 dist/
 out/
 .DS_Store
+
+# Temporary investigation files
+*.diff
+*.patch
+*.json
+!package.json
+electron-fork/
+PR_DESCRIPTION.md
