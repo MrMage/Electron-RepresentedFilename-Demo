@@ -1,0 +1,12 @@
+{
+  "name": "electron-representedfilename-demo",
+  "version": "1.0.0",
+  "description": "Demo app showing window title and represented filename on macOS",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^34.5.8"
+  }
+}
